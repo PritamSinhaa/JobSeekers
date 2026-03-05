@@ -6,7 +6,7 @@ function HeroSection() {
   return (
     <div className="text-center">
       <div className="flex flex-col gap-5 my-10">
-        <span className="px-4 py-2 bg-gray-100 text-[#f83002] rounded-full font-medium">
+        <span className="py-2 bg-gray-100 text-[#f83002] font-medium rounded-xl">
           No. 1 Job Hunt Website
         </span>
         <h1 className="text-5xl font-bold">
