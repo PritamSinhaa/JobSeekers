@@ -22,7 +22,8 @@ const ThemeToggle = () => {
     };
 
     return (
-        <button onClick={toggleTheme} className='p-2 rounded-full bg-gray-200 dark:bg-gray-800'>
+        <button onClick={toggleTheme} className='p-2 rounded-full bg-gray-200
+         dark:bg-gray-800 border-gray-100 dark:border-gray-800 cursor-pointer'>
             {isDark ? <Sun size={20}/> : <Moon size={20}/>}
         </button>
     )

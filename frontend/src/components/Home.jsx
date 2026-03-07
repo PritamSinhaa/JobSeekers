@@ -7,7 +7,7 @@ import Footer from './Footer'
 
 function Home() {
   return (
-    <div className='mx-7'>
+    <div>
       <Navbar/>
       <HeroSection/>
       <CategoryCarousel/>
