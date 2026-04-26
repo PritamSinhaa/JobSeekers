@@ -17,19 +17,22 @@ import { MdOutlineLogout } from "react-icons/md";
 import { Link } from "react-router-dom";
 import { useSelector } from "react-redux";
 import store from "@/redux/store";
+import ThemeToggle from "@/components/ThemeToggle";
 
 function Navbar() {
   const {user}= useSelector(store=>store.auth)
 
   return (
-    <div className="bg-white">
-      <div className=" flex items-center justify-between mx-auto max-w-7xl h-16">
+    <div className="bg-gray-100 border-gray-200 dark:bg-gray-900">
+      <div className=" flex items-center justify-between px-5 px-auto h-16">
         <div>
           <h1 className="text-2xl font-bold">
-            Job<span className="text-[#F83002]">Portal</span>
+            Job<span className="text-[#6a38c2]">Portal</span>
           </h1>
         </div>
+        
         <div className="flex items-center gap-12">
+          <ThemeToggle/>
           <ul className="flex font-medium items-center gap-5">
             
             <Link to="/"><li>Home</li></Link>
@@ -39,9 +42,9 @@ function Navbar() {
 
           {!user ? (
             <div>
-              <Link to={"/login"} ><Button variant="outline" className="cursor-pointer">Login</Button></Link>
+              <Link to={"/login"} ><Button variant="outline" className="cursor-pointer px-5">Login</Button></Link>
               &nbsp;
-              <Link to={"/signup"}><Button className="bg-[#6a38c2] hover:bg-[#5b30a6] cursor-pointer">SignUp</Button></Link>
+              <Link to={"/signup"}><Button className="bg-[#6a38c2] hover:bg-[#5b30a6] cursor-pointer px-5">SignUp</Button></Link>
             </div>
           ) : (
             <Popover>

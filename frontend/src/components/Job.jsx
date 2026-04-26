@@ -11,9 +11,9 @@ function Job() {
   const jobId = "kdhfas";
 
   return (
-    <div className="p-5 rounded-md shadow-xl bg-white border border-gray-100">
+    <div className="p-5 rounded-md shadow-xl bg-white dark:bg-gray-900 duration-500 transform-all hover:scale-102 border border-gray-200 dark:border-gray-800">
       <div className=" flex items-center justify-between">
-        <p className="text-sm text-gray-500">2 days ago</p>
+        <p className="text-sm text-gray-500 dark:">2 days ago</p>
         <Button variant="outline" className="rounded-full" size="icon">
           <Bookmark />
         </Button>
