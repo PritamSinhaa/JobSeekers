@@ -1,8 +1,11 @@
 import React from "react";
 import Navbar from "./ui/shared/Navbar";
 import Job from "./Job";
+import Footer from "./Footer";
+import { Button } from "./ui/button";
+import { Search } from "lucide-react";
 
-const randomJobs = [1, 2, 3,4,5,6,7];
+const randomJobs = [1, 2, 3, 4, 5, 6, 7];
 
 function Browse() {
   return (
@@ -16,6 +19,7 @@ function Browse() {
           })}
         </div>
       </div>
+      <Footer />
     </div>
   );
 }

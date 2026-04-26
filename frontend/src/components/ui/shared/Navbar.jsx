@@ -23,7 +23,7 @@ function Navbar() {
   const {user}= useSelector(store=>store.auth)
 
   return (
-    <div className="bg-gray-100 dark:bg-gray-900">
+    <div className="bg-gray-100 border-gray-200 dark:bg-gray-900">
       <div className=" flex items-center justify-between px-5 px-auto h-16">
         <div>
           <h1 className="text-2xl font-bold">
